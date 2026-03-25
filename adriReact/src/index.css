@@ -1,0 +1,43 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  margin: 0;
+}
+
+/* FORZAR QUE TU CSS GANE */
+.card {
+  border: none !important;
+  border-radius: 18px !important;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1) !important;
+}
+
+.btn-primary {
+  background: #c5227c !important;
+  border: none !important;
+}
+
+.btn-success {
+  background: #e073af !important;
+  border: none !important;
+}
+
+.accordion-button:not(.collapsed) {
+  background: #c5227c !important;
+  color: white !important;
+}
+.carousel img {
+  height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.carousel {
+  margin-top: 40px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.btn-secondary{
+  background-color: #c5227c;
+  border: none;
+}

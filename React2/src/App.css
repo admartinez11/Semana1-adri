@@ -1,0 +1,105 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #fff, #fdf2f8);
+}
+
+/* CONTENEDOR */
+.app-container {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #fff, #fce7f3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 0;
+}
+
+/* TITULO */
+.app-titulo {
+  text-align: center;
+  color: #08060d;
+  font-size: 2.8rem;
+  margin-bottom: 40px;
+  letter-spacing: -1px;
+  width: 100%;
+  padding: 0 20px;
+  font-weight: 600;
+}
+
+/* DETALLE DE COLOR */
+.app-titulo span {
+  color: #c5227c;
+}
+
+/* GRID */
+.cards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  width: 100%;
+  padding: 0 20px;
+}
+
+/* FOOTER */
+.app-footer {
+  text-align: center;
+  margin-top: 60px;
+  padding: 20px;
+  color: #6b6375;
+  font-size: 1rem;
+  width: 100%;
+}
+
+/* CAJITA FOOTER */
+.app-footer p {
+  background: rgba(197, 34, 124, 0.08);
+  display: inline-block;
+  padding: 10px 25px;
+  border-radius: 999px;
+  border: 1px solid rgba(197, 34, 124, 0.2);
+}
+
+/* HOVER SUTIL (PRO) */
+.cards-grid > * {
+  transition: transform 0.3s ease;
+}
+
+.cards-grid > *:hover {
+  transform: translateY(-6px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .app-titulo {
+    font-size: 2rem;
+  }
+
+  .cards-grid {
+    gap: 20px;
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-titulo {
+    font-size: 1.6rem;
+    margin-bottom: 30px;
+  }
+
+  .app-container {
+    padding: 20px 0;
+  }
+
+  .cards-grid {
+    padding: 0 10px;
+  }
+}
